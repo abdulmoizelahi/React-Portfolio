@@ -1,0 +1,48 @@
+.tabsbar-tabs {
+  display: flex;
+  background: rgb(0, 0, 0);
+  overflow-x: auto;
+  border-bottom: 1px solid #54acb8;
+}
+
+.tabs-file-wrap span {
+  position: relative;
+  display: flex;
+  padding: 0.4375rem 1.25rem;
+  align-items: center;
+  cursor: pointer;
+  margin: 0.3125rem;
+  gap: 0.225rem;
+}
+
+.tabs-file-wrap a {
+  text-decoration: none;
+}
+
+.tabs-file-wrap p {
+  font-family: Source Sans Pro, sans-serif;
+  font-size: 0.8599rem;
+  color: rgb(255, 255, 255);
+}
+
+.tabs-file-wrap {
+  border-right: 1px solid #54acb8;
+}
+
+.tabs-file-wrap span::before,
+.tabs-file-wrap span::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border: 1px dashed rgb(255, 165, 0);
+  opacity: 0;
+  top: 0;
+  left: 0;
+  box-sizing: border-box;
+}
+
+.tabs-file-wrap:hover span::before,
+.tabs-file-wrap:hover span::after {
+  opacity: 1;
+}

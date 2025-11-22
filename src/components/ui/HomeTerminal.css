@@ -1,0 +1,72 @@
+.terminal-container {
+  background-color: #000000;
+  width: 100%;
+  max-width: 100%;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
+  font-family: "Fira Code", monospace;
+  color: #ffffff;
+  overflow: hidden;
+  z-index: 10;
+}
+
+.terminal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #000000;
+  padding: 0.4rem 1rem;
+  border-bottom: 1px solid #54acb8;
+  border-top: 1px solid #54acb8;
+}
+
+.terminal-title {
+  font-size: 0.8rem;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+.terminal-body {
+  padding: 1.2rem;
+  font-size: 0.95rem;
+  min-height: 135px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.terminal-line {
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.terminal-line:first-child {
+  color: #4fc1ff;
+}
+
+.terminal-line:nth-child(5) {
+  color: #b5cea8;
+}
+
+.terminal-line:last-child {
+  color: #27c93f;
+  font-weight: bold;
+}
+
+.terminal-cursor {
+  color: #d4d4d4;
+  animation: blink 1s infinite;
+  width: 10px;
+  height: 15px;
+  display: inline-block;
+}
+
+@keyframes blink {
+  0%,
+  50% {
+    opacity: 1;
+  }
+  50.1%,
+  100% {
+    opacity: 0;
+  }
+}
