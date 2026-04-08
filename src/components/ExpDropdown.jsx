@@ -5,6 +5,7 @@ import { BiCode } from "react-icons/bi";
 import { BsHash } from "react-icons/bs";
 import { VscJson } from "react-icons/vsc";
 import { DiGit } from "react-icons/di";
+import { Link } from "react-router-dom";
 
 const ExpDropdown = () => {
   return (
@@ -18,48 +19,48 @@ const ExpDropdown = () => {
 
       <div className="dropdown-menu-wrap">
         <div className="menu-file-wrap">
-          <a href="/">
+          <Link href="/">
             <span>
               <DiReact className="ddmenu-icon react-icon" />
               <p className="exp-portfolio-file">Home.jsx</p>
             </span>
-          </a>
+          </Link>
         </div>
 
         <div className="menu-file-wrap">
-          <a href="/">
+          <Link href="/">
             <span>
               <BiCode className="ddmenu-icon html-icon" />
               <p className="exp-portfolio-file">About.html</p>
             </span>
-          </a>
+          </Link>
         </div>
 
         <div className="menu-file-wrap">
-          <a href="/">
+          <Link href="/">
             <span>
               <BsHash className="ddmenu-icon css-icon" />
               <p className="exp-portfolio-file">Contact.css</p>
             </span>
-          </a>
+          </Link>
         </div>
 
         <div className="menu-file-wrap">
-          <a href="/">
+          <Link href="/">
             <span>
               <VscJson className="ddmenu-icon json-icon" />
               <p className="exp-portfolio-file">Projects.json</p>
             </span>
-          </a>
+          </Link>
         </div>
 
         <div className="menu-file-wrap">
-          <a href="/">
+          <Link href="/">
             <span>
               <DiGit className="ddmenu-icon git-icon" />
               <p className="exp-portfolio-file">Github.git</p>
             </span>
-          </a>
+          </Link>
         </div>
       </div>
     </>

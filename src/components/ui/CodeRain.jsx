@@ -110,7 +110,7 @@ const CodeRain = ({
         position: "absolute",
         top: `${topOffset}px`,
         left: `${leftOffset}px`,
-        width: `calc(100vw - ${leftOffset}px)`,
+        width: `calc(99vw - ${leftOffset}px)`,
         height: `calc(100vh - ${topOffset}px)`,
         overflow: "hidden",
         pointerEvents: "none",

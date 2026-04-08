@@ -4,6 +4,7 @@ import Editor from "./components/Editor";
 import Explorer from "./components/Explorer";
 import Sidebar from "./components/Sidebar";
 import Titlebar from "./components/Titlebar";
+import Footer from "./components/ui/Footer";
 
 function App() {
   return (
@@ -12,7 +13,13 @@ function App() {
 
       <div className="Layout_main">
         <Sidebar />
-        <Explorer />
+        <Routes>
+          <Route path="/" element={<Explorer />} />
+          <Route path="/about" element={<Explorer />} />
+          <Route path="/contact" element={<Explorer />} />
+          <Route path="/projects" element={<Explorer />} />
+          <Route path="/github" element={<Explorer />} />
+        </Routes>
 
         <Routes>
           <Route path="/" element={<Editor />} />
@@ -22,6 +29,8 @@ function App() {
           <Route path="/github" element={<Editor />} />
         </Routes>
       </div>
+
+      <Footer />
     </>
   );
 }
