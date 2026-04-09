@@ -51,7 +51,7 @@ const About = () => {
           <div className="terminal-line">
             <span className="terminal-prompt">$</span>
             <span className="terminal-command">cat</span>
-            <span className="terminal-file">about.md</span>
+            <span className="terminal-file">about.html</span>
           </div>
           <div className="header-divider"></div>
         </div>
@@ -117,8 +117,8 @@ const About = () => {
                     <div className="stat-label">Projects Completed</div>
                   </div>
                   <div className="stat-card">
-                    <div className="stat-value">1</div>
-                    <div className="stat-label">Years Experience</div>
+                    <div className="stat-value">6+</div>
+                    <div className="stat-label">Months Experience</div>
                   </div>
                   <div className="stat-card">
                     <div className="stat-value">∞</div>

@@ -47,10 +47,10 @@ const Tabsbar = () => {
         </div>
 
         <div className="tabs-file-wrap">
-          <Link to="/github">
+          <Link to="/contact">
             <span>
               <DiGit className="tabs-icon git-icon" />
-              <p className="tabs-portfolio-file">Github.git</p>
+              <p className="tabs-portfolio-file">Hire.me</p>
             </span>
           </Link>
         </div>

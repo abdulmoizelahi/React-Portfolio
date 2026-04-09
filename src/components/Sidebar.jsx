@@ -20,7 +20,7 @@ const Sidebar = () => {
           </div>
         </a>
 
-        <a href="/github" className="sidebar__icon-link">
+        <a href="/about" className="sidebar__icon-link">
           <div className="sidebar__icon-container">
             <TfiSearch className="sidebar__icon" />
           </div>
@@ -32,7 +32,7 @@ const Sidebar = () => {
           </div>
         </a>
 
-        <a href="/articles" className="sidebar__icon-link">
+        <a href="/projects" className="sidebar__icon-link">
           <div className="sidebar__icon-container">
             <VscDebugAlt className="sidebar__icon" />
           </div>
@@ -51,13 +51,13 @@ const Sidebar = () => {
       {/* Bottom Icons */}
       <div className="sidebar__bottom">
         <div className="sidebar__icon-container">
-          <a href="/about">
+          <a href="/contact">
             <VscAccount className="sidebar__icon" />
           </a>
         </div>
 
         <div className="sidebar__icon-container">
-          <a href="/settings">
+          <a href="/contact">
             <VscSettingsGear className="sidebar__icon" />
           </a>
         </div>

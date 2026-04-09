@@ -12,7 +12,7 @@ const Footer = () => {
       {/* Left Section */}
       <div className="footer-group">
         <a
-          href="https://github.com/itsnitinr/vscode-portfolio"
+          href="https://github.com/abdulmoizelahi"
           target="_blank"
           rel="noreferrer noopener"
           className="footer-item"

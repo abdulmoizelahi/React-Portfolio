@@ -55,10 +55,10 @@ const ExpDropdown = () => {
         </div>
 
         <div className="menu-file-wrap">
-          <Link to="/github">
+          <Link to="/contact">
             <span>
               <DiGit className="ddmenu-icon git-icon" />
-              <p className="exp-portfolio-file">Github.git</p>
+              <p className="exp-portfolio-file">Hire.me</p>
             </span>
           </Link>
         </div>
