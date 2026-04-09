@@ -1,15 +1,12 @@
 import Tabsbar from "./Tabsbar";
 import "./Editor.css";
-import Home from "./pages/Home";
 
-const Editor = () => {
+const Editor = ({ page }) => {
   return (
-    <>
-      <div className="tabsbar-and-editor-wrapp">
-        <Tabsbar></Tabsbar>
-        <Home></Home>
-      </div>
-    </>
+    <div className="tabsbar-and-editor-wrapp">
+      <Tabsbar />
+      {page} {/* Ye dynamically render karega page */}
+    </div>
   );
 };
 

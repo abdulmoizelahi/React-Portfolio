@@ -20,7 +20,7 @@ const Tabsbar = () => {
         </div>
 
         <div className="tabs-file-wrap">
-          <Link to="/">
+          <Link to="/about">
             <span>
               <BiCode className="tabs-icon html-icon" />
               <p className="tabs-portfolio-file">About.html</p>
@@ -29,7 +29,7 @@ const Tabsbar = () => {
         </div>
 
         <div className="tabs-file-wrap">
-          <Link to="/">
+          <Link to="/contact">
             <span>
               <BsHash className="tabs-icon css-icon" />
               <p className="tabs-portfolio-file">Contact.css</p>
@@ -38,7 +38,7 @@ const Tabsbar = () => {
         </div>
 
         <div className="tabs-file-wrap">
-          <Link to="/">
+          <Link to="/projects">
             <span>
               <VscJson className="tabs-icon json-icon" />
               <p className="tabs-portfolio-file">Projects.json</p>
@@ -47,7 +47,7 @@ const Tabsbar = () => {
         </div>
 
         <div className="tabs-file-wrap">
-          <Link to="/">
+          <Link to="/github">
             <span>
               <DiGit className="tabs-icon git-icon" />
               <p className="tabs-portfolio-file">Github.git</p>

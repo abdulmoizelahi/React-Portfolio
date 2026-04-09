@@ -5,31 +5,28 @@ import Explorer from "./components/Explorer";
 import Sidebar from "./components/Sidebar";
 import Titlebar from "./components/Titlebar";
 import Footer from "./components/ui/Footer";
+import Home from "./components/pages/Home";
+import About from "./components/pages/About";
+import Contact from "./components/pages/Contact";
+import Projects from "./components/pages/Projects";
+import Github from "./components/pages/Github";
 
 function App() {
   return (
     <>
       <Titlebar />
-
       <div className="Layout_main">
         <Sidebar />
-        <Routes>
-          <Route path="/" element={<Explorer />} />
-          <Route path="/about" element={<Explorer />} />
-          <Route path="/contact" element={<Explorer />} />
-          <Route path="/projects" element={<Explorer />} />
-          <Route path="/github" element={<Explorer />} />
-        </Routes>
+        <Explorer />
 
         <Routes>
-          <Route path="/" element={<Editor />} />
-          <Route path="/about" element={<Editor />} />
-          <Route path="/contact" element={<Editor />} />
-          <Route path="/projects" element={<Editor />} />
-          <Route path="/github" element={<Editor />} />
+          <Route path="/" element={<Editor page={<Home />} />} />
+          <Route path="/about" element={<Editor page={<About />} />} />
+          <Route path="/contact" element={<Editor page={<Contact />} />} />
+          <Route path="/projects" element={<Editor page={<Projects />} />} />
+          <Route path="/github" element={<Editor page={<Github />} />} />
         </Routes>
       </div>
-
       <Footer />
     </>
   );
