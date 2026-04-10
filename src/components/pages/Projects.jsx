@@ -30,7 +30,7 @@ const PROJECTS = [
     description:
       "Personal portfolio built with React to showcase skills, projects, and experience with a modern, responsive UI.",
     tech: ["HTML", "CSS", "React", "JavaScript"],
-    live: "https://yourportfolio.com",
+    live: "https://moiz-elahi-portfolio.vercel.app/",
     github: "https://github.com/abdulmoizelahi/React-Portfolio.git",
   },
   {
@@ -54,8 +54,8 @@ const PROJECTS = [
     description:
       "High-impact marketing agency landing page with engaging visuals, campaign sections, and smooth vanilla JS interactions.",
     tech: ["HTML", "CSS", "JavaScript"],
-    live: "https://marketingagency.com",
-    github: "https://github.com/abdulmoizelahi/MarketingAgency",
+    live: "https://abdulmoizelahi.github.io/APEXX-ENTERPRISES/",
+    github: "https://github.com/abdulmoizelahi/APEXX-ENTERPRISES",
   },
   {
     title: "Construction Web App",
